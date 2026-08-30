@@ -1,0 +1,68 @@
+---
+import '../styles/global.css';
+const { title, page } = Astro.props;
+const b = import.meta.env.BASE_URL;
+---
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="מיכל תבור - פיתוח ועיצוב למידה. קורסים דיגיטליים, כלי AI, סרטונים ותכנים אינטראקטיביים." />
+  <title>{title}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700&family=Secular+One&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<header class="site-head">
+  <div class="head-inner">
+    <div class="brand">מיכל תבור<em>.</em></div>
+    <div class="head-right">
+      <nav id="nav">
+        <a href={b} aria-current={page === 'home' ? 'page' : 'false'} data-he="בית" data-en="Home">בית</a>
+        <a href={b + 'clients/'} aria-current={page === 'clients' ? 'page' : 'false'} data-he="לקוחות" data-en="Clients">לקוחות</a>
+        <a href={b + 'contact/'} aria-current={page === 'contact' ? 'page' : 'false'} data-he="צרו קשר" data-en="Contact">צרו קשר</a>
+      </nav>
+      <button class="lang" id="lang" data-he="EN" data-en="עברית">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="page">
+    <slot />
+  </div>
+</main>
+
+<footer>
+  <div class="foot-inner">
+    <span data-he="© 2026 מיכל תבור · פיתוח ועיצוב למידה" data-en="© 2026 Michal Tavor · Learning design & development">© 2026 מיכל תבור · פיתוח ועיצוב למידה</span>
+    <span>marcitavor@gmail.com</span>
+  </div>
+</footer>
+
+<script is:inline>
+  (function () {
+    const titles = {
+      he: document.title,
+      en: document.title.replace('מיכל תבור', 'Michal Tavor').replace('פיתוח ועיצוב למידה', 'Learning design & development').replace('לקוחות', 'Clients').replace('צרו קשר', 'Contact')
+    };
+    function apply(lang) {
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'he' ? 'rtl' : 'ltr';
+      document.querySelectorAll('[data-he]').forEach(function (el) { el.textContent = el.dataset[lang]; });
+      document.title = titles[lang];
+    }
+    let lang = localStorage.getItem('mt-lang') || 'he';
+    if (lang === 'en') apply('en');
+    document.getElementById('lang').addEventListener('click', function () {
+      lang = lang === 'he' ? 'en' : 'he';
+      localStorage.setItem('mt-lang', lang);
+      apply(lang);
+    });
+  })();
+</script>
+</body>
+</html>

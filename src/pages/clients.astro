@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+const b = import.meta.env.BASE_URL;
+---
+<Base title="מיכל תבור | לקוחות" page="clients">
+<div class="wrap page-head">
+    <h2 data-he="לקוחות" data-en="Clients">לקוחות</h2>
+    <p data-he="ארגונים שבחרו לעבוד איתי" data-en="Organizations I work with">ארגונים שבחרו לעבוד איתי</p>
+  </div>
+  <div class="wrap">
+    <div class="logo-row">
+      <div class="tile"><img src={b + "assets/barilan.png"} alt="אוניברסיטת בר-אילן" /></div>
+      <div class="tile"><img src={b + "assets/jfrog.png"} alt="JFrog" /></div>
+      <div class="tile"><img src={b + "assets/checkpoint.png"} alt="Check Point" /></div>
+    </div>
+    <div class="logos">
+      <div class="tile"><img src={b + "assets/netafim.png"} alt="Netafim" /></div>
+      <div class="tile"><img src={b + "assets/orbia.png"} alt="Orbia" /></div>
+      <div class="tile"><img src={b + "assets/deloitte.png"} alt="Deloitte" /></div>
+      <div class="tile"><img src={b + "assets/beinleumi.png"} alt="בינלאומי TECH" /></div>
+      <div class="tile"><img src={b + "assets/ness.png"} alt="Ness Technologies" /></div>
+      <div class="tile"><img src={b + "assets/experteam.png"} alt="ExperTeam" /></div>
+      <div class="tile"><img src={b + "assets/tzabar.png"} alt="צבר רפואה" /></div>
+      <div class="tile"><img src={b + "assets/wingate.png"} alt="המרכז האקדמי לוינסקי-וינגייט" /></div>
+    </div>
+  </div>
+</Base>

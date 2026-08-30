@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+const b = import.meta.env.BASE_URL;
+---
+<Base title="מיכל תבור | צרו קשר" page="contact">
+<div class="wrap page-head">
+    <h2 data-he="נעים להכיר" data-en="Nice to meet you">נעים להכיר</h2>
+    <p data-he="אשמח לשמוע על אתגר הלמידה שלכם ולחשוב יחד על הדרך הנכונה אליו" data-en="Tell me about your learning challenge and let&#39;s think it through together">אשמח לשמוע על אתגר הלמידה שלכם ולחשוב יחד על הדרך הנכונה אליו</p>
+  </div>
+  <div class="wrap contact-grid">
+    <img class="portrait" src={b + "assets/michal.jpg"} alt="מיכל תבור" />
+    <div class="contact-list">
+      <a class="contact-item" href="mailto:marcitavor@gmail.com">
+        <div class="ci-icon">✉</div>
+        <div><div class="ci-label" data-he="מייל" data-en="Email">מייל</div><div class="ci-value">marcitavor@gmail.com</div></div>
+      </a>
+      <a class="contact-item" href="tel:+972504014547">
+        <div class="ci-icon">✆</div>
+        <div><div class="ci-label" data-he="טלפון" data-en="Phone">טלפון</div><div class="ci-value">050-4014547</div></div>
+      </a>
+      <a class="contact-item" href="https://www.linkedin.com/in/michal-tavor-15b7b05/" target="_blank" rel="noopener">
+        <div class="ci-icon">in</div>
+        <div><div class="ci-label" data-he="לינקדאין" data-en="LinkedIn">לינקדאין</div><div class="ci-value">michal-tavor</div></div>
+      </a>
+    </div>
+  </div>
+</Base>

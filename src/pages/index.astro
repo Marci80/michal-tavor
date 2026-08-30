@@ -1,0 +1,98 @@
+---
+import Base from '../layouts/Base.astro';
+const b = import.meta.env.BASE_URL;
+---
+<Base title="מיכל תבור | פיתוח ועיצוב למידה" page="home">
+<div class="wrap hero-top">
+    <p class="eyebrow" data-he="פיתוח ועיצוב למידה" data-en="LEARNING DESIGN &amp; DEVELOPMENT">פיתוח ועיצוב למידה</p>
+    <h1 data-he="מיכל תבור" data-en="Michal Tavor">מיכל תבור</h1>
+    <p class="tagline"><span data-he="הלמידה מתחילה כאן" data-en="Learning starts here">הלמידה מתחילה כאן</span></p>
+  </div>
+
+  <div class="video-band">
+    <video autoplay muted loop playsinline poster={b + "assets/banner-poster.jpg"}><source src={b + "assets/banner.mp4"} type="video/mp4" /></video>
+  </div>
+
+  <div class="wrap intro">
+    <p class="about" data-he="אני מפתחת ומעצבת למידה, ומשלבת פדגוגיה וטכנולוגיה כדי ליצור חוויות למידה מעניינות וחוויתיות. אני מוצאת פתרונות יצירתיים לאתגרים ארגוניים, והופכת תוכן מקצועי מורכב למסע למידה פשוט ומזמין. אני מלווה את התהליך מקצה לקצה - מתכנון המאקרו והמיקרו, דרך ההפקה במגוון כלים, ועד ההטמעה במערכות הלמידה." data-en="I design and develop learning, blending pedagogy and technology into experiences people enjoy being part of. I find creative solutions to organizational challenges and turn complex professional content into a simple, inviting learning journey. I manage the process end to end - from macro and micro development, through production across a range of tools, to implementation in the learning systems.">אני מפתחת ומעצבת למידה, ומשלבת פדגוגיה וטכנולוגיה כדי ליצור חוויות למידה מעניינות וחוויתיות. אני מוצאת פתרונות יצירתיים לאתגרים ארגוניים, והופכת תוכן מקצועי מורכב למסע למידה פשוט ומזמין. אני מלווה את התהליך מקצה לקצה - מתכנון המאקרו והמיקרו, דרך ההפקה במגוון כלים, ועד ההטמעה במערכות הלמידה.</p>
+    <div class="cta-row">
+        <a class="btn btn-solid" href={b + "contact/"} data-he="דברו איתי" data-en="Get in touch">דברו איתי</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/michal-tavor-15b7b05/recent-activity/all/" target="_blank" rel="noopener" data-he="הפוסטים שלי בלינקדאין" data-en="My LinkedIn posts">הפוסטים שלי בלינקדאין</a>
+      </div>
+  </div>
+
+  <div class="wrap work">
+    <div class="sec-head">
+      <h2 data-he="תיק עבודות" data-en="Portfolio">תיק עבודות</h2>
+    </div>
+
+    <div class="grid">
+
+      <article class="card">
+        <div class="thumb"><img src={b + "assets/courses.jpg"} alt="" />
+        </div>
+        <div class="card-body">
+          <h3 data-he="קורסים דיגיטליים" data-en="Digital courses">קורסים דיגיטליים</h3>
+          <p data-he="פיתוח מאקרו ומיקרו" data-en="Macro and micro development">פיתוח מאקרו ומיקרו</p>
+          <div class="links">
+            <a class="link-pill" href="https://campus.gov.il/course/digitalil-gov-digitalil-microcopyforgovil-he/" target="_blank" rel="noopener" data-he="בקרו בקורס" data-en="Visit a course">בקרו בקורס</a>
+            <a class="link-pill" href="https://campus.gov.il/course/moh-gov-selfc-he/" target="_blank" rel="noopener" data-he="בקרו בקורס" data-en="Visit a course">בקרו בקורס</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb"><img src={b + "assets/aitool.jpg"} alt="" />
+        </div>
+        <div class="card-body">
+          <h3 data-he="כלי תכנון מבוססי AI" data-en="AI-based planning tools">כלי תכנון מבוססי AI</h3>
+          <p data-he="פיתוח והפקת כלי תכנון" data-en="Developing and producing planning tools">פיתוח והפקת כלי תכנון</p>
+          <div class="links">
+            <a class="link-pill" href="https://aimedialab.netlify.app/" target="_blank" rel="noopener" data-he="צפו בכלי" data-en="View the tool">צפו בכלי</a>
+            <a class="link-pill" href="https://gemini.google.com/share/2bb8077ef50a" target="_blank" rel="noopener" data-he="צפו בצ&#39;קליסט" data-en="View the checklist">צפו בצ&#39;קליסט</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb"><img src={b + "assets/video.jpg"} alt="" />
+        </div>
+        <div class="card-body">
+          <h3 data-he="סרטונים בכלים שונים" data-en="Videos in various tools">סרטונים בכלים שונים</h3>
+          <p data-he="כתיבה והפקה של סרטונים" data-en="Writing and producing videos">כתיבה והפקה של סרטונים</p>
+          <div class="links">
+            <a class="link-pill" href="https://drive.google.com/file/d/1oSCdSdMso9HE9Yc0r_ywI1MFFXyVvJz9/view" target="_blank" rel="noopener" data-he="צפו בסרטון" data-en="Watch a video">צפו בסרטון</a>
+            <a class="link-pill" href="https://drive.google.com/file/d/1WMk0V-k55iv3AbVk_cGqE4PrnniY15xG/view" target="_blank" rel="noopener" data-he="צפו בגלריית דוגמאות" data-en="Watch the gallery">צפו בגלריית דוגמאות</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb"><img src={b + "assets/interactive.jpg"} alt="" />
+        </div>
+        <div class="card-body">
+          <h3 data-he="תכנים אינטראקטיביים מבוססי AI" data-en="AI-based interactive content">תכנים אינטראקטיביים מבוססי AI</h3>
+          <p data-he="כתיבה והפקה של תכנים אינטראקטיביים" data-en="Writing and producing interactive content">כתיבה והפקה של תכנים אינטראקטיביים</p>
+          <div class="links">
+            <a class="link-pill" href="https://marci80.github.io/sorgot-website/" target="_blank" rel="noopener" data-he="צפו באתר ומשחק" data-en="Site and game">צפו באתר ומשחק</a>
+            <a class="link-pill" href="https://drive.google.com/file/d/1etNlpacs2wyxoH_ozCpgQwAh_OrBUi7R/view?usp=sharing" target="_blank" rel="noopener" data-he="צפו במשחק" data-en="Play a game">צפו במשחק</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb"><img src={b + "assets/vyond.jpg"} alt="" />
+        </div>
+        <div class="card-body">
+          <h3 data-he="סרטוני Vyond" data-en="Vyond videos">סרטוני Vyond</h3>
+          <p data-he="כתיבה והפקה של סרטוני הסבר" data-en="Writing and producing explainer videos">כתיבה והפקה של סרטוני הסבר</p>
+          <div class="links">
+            <a class="link-pill" href="https://drive.google.com/file/d/17kkENvnfMGxB4GdIwHjjvRWdZmfJzgSM/view?usp=sharing" target="_blank" rel="noopener" data-he="צפו בסרטון" data-en="Watch a video">צפו בסרטון</a>
+            <a class="link-pill" href="https://drive.google.com/file/d/1nyjEy_mU1eEy9hJZ7QlqRqiTLEqwo6Sy/view?usp=sharing" target="_blank" rel="noopener" data-he="צפו בגלריית דוגמאות" data-en="Watch the gallery">צפו בגלריית דוגמאות</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</Base>
